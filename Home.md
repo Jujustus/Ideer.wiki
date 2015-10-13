@@ -1,6 +1,6 @@
 Welcome to the Ideer wiki!
 
-* Cykeldriven TV
+* [Cykeldriven TV](https://github.com/Jujustus/Ideer/wiki/Cykeldriven-TV)
 * 20mm z touch-off block
 * Arduino solföljare
 * Gängställ
