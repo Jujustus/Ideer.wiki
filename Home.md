@@ -2,7 +2,7 @@ Welcome to the Ideer wiki!
 
 * [Cykeldriven TV](https://github.com/Jujustus/Ideer/wiki/Cykeldriven-TV)
 * 20mm z touch-off block
-* Arduino solföljare
+* [Arduino solföljare](https://github.com/mootboy/sunstepper)
 * Gängställ
 * Testa nya VFDn på bänkborrmaskinen
 * Bättre design på Manges wire-hållare
